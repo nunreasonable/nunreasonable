@@ -25,8 +25,8 @@ daeese; daeeseD; nunreasonable; wtv
 
 Won't really say much except:
 
-- Fullstack developer @ [VLTRA Entertainment](https://discord.gg/3qdvhkNSS8)
-- I work with C#, JS, HTML & CSS, plus Luau for Roblox and lately C++ / Qt and Rust for ii on Windows
+- Fullstack developer
+- I work with Rust, C#, JS, HTML & CSS, plus Luau for Roblox and C++ / Qt for ii on Windows
 
 ### Toolbox
 
@@ -47,13 +47,13 @@ Won't really say much except:
 
 #### [Illogical Windows](https://github.com/nunreasonable/ii-windows)
 
-end-4's [illogical-impulse](https://github.com/end-4/dots-hyprland) Quickshell desktop, ported from Hyprland to run natively on Windows 10 and 11, through a Quickshell fork with a native Windows backend (C++, Qt 6 / QML, Direct3D 11, WinRT). Spotlight search, optional dwindle tiling, `Win`+drag, the Settings app, screen recording, live video wallpapers and Material You colors from your wallpaper, in four looks: ii, pctrade's [end4-pC](https://github.com/pctrade/end4-pC), [NabyScape](https://github.com/BillyNabil/nabyscape) and [SekaiPop](https://github.com/Blapples/SekaiPop). The GUI setup is Rust / Tauri and installs per user, no admin rights needed.
+end-4's [illogical-impulse](https://github.com/end-4/dots-hyprland) Quickshell desktop, ported from Hyprland to run natively on Windows 10 and 11, through a Quickshell fork with a native Windows backend (C++, Qt 6 / QML, Direct3D 11, WinRT). Spotlight search, optional dwindle tiling, `Win`+drag, the Settings app, screen recording, live video wallpapers and Material You colors from your wallpaper, in eleven looks: ii, pctrade's [end4-pC](https://github.com/pctrade/end4-pC), [NabyScape](https://github.com/BillyNabil/nabyscape), [SekaiPop](https://github.com/Blapples/SekaiPop) and seven of my own. The GUI setup is Rust / Tauri and installs per user, no admin rights needed.
 
-**Illogical Windows** (formerly ii-windows): **26.1.2.0 “Pogo-Sticking Walrus” is stable**. It adds SekaiPop, based on [Blapples’ work](https://github.com/Blapples/SekaiPop) with permission, the Colonies wallpaper transition, setup without PowerShell, reliable preset saving (thanks to @rubenmarcus), dock and Settings fixes, digital-clock color and Scrolling widths. Native ARM64 remains experimental (Windows 11 24H2 build 26100.2605+). It is still unsigned: code signing through the SignPath Foundation has been requested but is not available yet. Microsoft Defender may flag or remove unsigned builds; see the release notes for the current notice.
+**26.2.0.0 “Moonwalking Radiator” is stable**. It adds seven visual styles — Mainel, Tinta, Caractere, Riso, Quadrinho, Aquário and Aparelho — and switching styles now remembers what you changed in each one. With the end4-pC layout, Settings becomes pctrade's card dashboard. Also new: an opt-in Claude Code panel that lists and resumes your sessions (inspired by lukpednoi's [Anserin](https://github.com/lukpednoi/Anserin)), a welcome screen, a big date clock and Quote and Greeting widgets, plus fixes for paths with accents and music recognition. Native ARM64 remains experimental (Windows 11 24H2 build 26100.2605+). It is still unsigned, so Microsoft Defender may flag or remove a new build; the setup shows how to add exclusions.
 
-[Release notes and downloads](https://github.com/nunreasonable/ii-windows/releases/tag/v26.1.2.0)
+[Release notes and downloads](https://github.com/nunreasonable/ii-windows/releases/tag/v26.2.0.0)
 
-<sub>[showcase](https://apps.daeese.me/illogicalwindows/) · [stable setup](https://github.com/nunreasonable/ii-windows/releases/tag/v26.1.2.0) · [quickshell fork](https://github.com/nunreasonable/quickshell/tree/windows) · [ii fork](https://github.com/nunreasonable/dots-hyprland/tree/ii-windows)</sub>
+<sub>[showcase](https://apps.daeese.me/illogicalwindows/) · [stable setup](https://github.com/nunreasonable/ii-windows/releases/tag/v26.2.0.0) · [quickshell fork](https://github.com/nunreasonable/quickshell/tree/windows) · [ii fork](https://github.com/nunreasonable/dots-hyprland/tree/ii-windows)</sub>
 
 <br/>
 
@@ -66,7 +66,7 @@ end-4's [illogical-impulse](https://github.com/end-4/dots-hyprland) Quickshell d
 
 #### [Sollarety](https://apps.daeese.me/sollarety/)
 
-Discord bot in C# / .NET for community servers: moderation with a warning history, Roblox verification through Roblox's official sign-in, music from YouTube, SoundCloud or Spotify, and a pile of fun commands. Moderation follows your server's own Discord permissions, and it never reads your messages — it doesn't request the Message Content intent at all.
+Discord bot for community servers: moderation with a warning history, Roblox verification through Roblox's official sign-in, music from YouTube, SoundCloud or Spotify, tickets, levels and a pile of fun commands. Moderation follows your server's own Discord permissions, and it never reads your messages — it doesn't request the Message Content intent at all. Rewritten in November 2026 from C# / .NET to Rust (poise, serenity and songbird), like ccore before it.
 
 <sub>[site](https://apps.daeese.me/sollarety/) · [add to a server](https://apps.daeese.me/sollarety/invite/)</sub>
 
@@ -83,9 +83,9 @@ Discord bot in C# / .NET for community servers: moderation with a warning histor
 
 Open-source community launcher that runs the official macOS Roblox client on Linux through [Rosemary](https://github.com/microlift/rosemary), a macOS compatibility layer. It downloads the client straight from Roblox and keeps it up to date, lifts the frame-rate cap, offers FastFlags from Roblox's allowlist and per-game profiles, checks the machine for things that get in the way, shows what you're playing on Discord and, if you turn it on, where the server you joined is. The client itself is never modified. Rust with GTK 4 / libadwaita, GPL-3.0+; experimental and only tested on one setup.
 
-**0.3.7** is current: a Flatpak with a one-line installer, plus Arch, Debian and RPM packages. The Flatpak ships Ginrose's build of Rosemary, now upstream main plus Ginrose's open pull requests, with rendering and input fixes. Its first launch upgrades the prefix to MiniDarwin 17, which 0.3.6 and older cannot reuse.
+**26.0.5.1** is current. Ginrose now runs natively on FreeBSD and GhostBSD as well as Linux, versions are numbered by year (year, major, features, fixes), and Discord can show the system you play on. Each release has a Flatpak with a one-line installer, Debian, Arch and RPM packages (Fedora and openSUSE), FreeBSD builds, a Nix flake and a Gentoo ebuild; the site has a download for each system and a page of common problems with their fixes. The Flatpak ships Ginrose's build of Rosemary: upstream main plus Ginrose's open pull requests.
 
-<sub>[site](https://apps.daeese.me/ginrose/) · [install](https://github.com/nunreasonable/ginrose-flatpak#install) · [releases](https://github.com/nunreasonable/ginrose-flatpak/releases/latest) · [source](https://github.com/nunreasonable/ginrose)</sub>
+<sub>[site](https://apps.daeese.me/ginrose/) · [download](https://apps.daeese.me/ginrose/#download) · [common problems](https://apps.daeese.me/ginrose/troubleshooting/) · [releases](https://github.com/nunreasonable/ginrose/releases/latest) · [source](https://github.com/nunreasonable/ginrose)</sub>
 
 <br/>
 
@@ -96,13 +96,13 @@ Open-source community launcher that runs the official macOS Roblox client on Lin
   </picture>
 </a>
 
-#### [Ginrose Studio](https://github.com/nunreasonable/ginrose-studio)
+#### [Ginrose Studio](https://apps.daeese.me/ginrose-studio/)
 
 The same idea for Roblox Studio: runs the official macOS Roblox Studio on Linux through Rosemary, built from Ginrose's code as a second program with its own app ID, folders and prefix. It's a development tool, so it leaves you in charge: any FastFlag, any environment variable or Rosemary build, a Repair button that downloads Studio again, and "Edit in Studio" links and Studio's browser login come back to the running Studio. Logging in, opening places, Team Create and dragging models work; some tools may still misbehave.
 
-**0.3.7** is current, as a Flatpak with a one-line installer and as Arch, Debian and RPM packages, on the same Rosemary build as Ginrose. Dragging in selection boxes and transform handles now works; Control acts as Command in every shortcut by default. The MiniDarwin 17 prefix cannot be reused by 0.3.6 or older.
+**26.0.6.0** is current, Linux only, as a Flatpak with a one-line installer, Debian, Arch and RPM packages, a Nix flake and a Gentoo ebuild. Scrolling the Properties panel no longer closes Studio, dialogs float on tiling compositors such as Hyprland, and Rosemary moves to newer upstream work with the main menu on KDE's global menu bar. Control acts as Command in every shortcut by default.
 
-<sub>[site](https://apps.daeese.me/ginrose-studio/) · [install](https://github.com/nunreasonable/ginrose-studio#install) · [releases](https://github.com/nunreasonable/ginrose-studio/releases/latest) · [source](https://github.com/nunreasonable/ginrose#ginrose-studio)</sub>
+<sub>[site](https://apps.daeese.me/ginrose-studio/) · [download](https://apps.daeese.me/ginrose-studio/#download) · [common problems](https://apps.daeese.me/ginrose-studio/troubleshooting/) · [releases](https://github.com/nunreasonable/ginrose/releases/tag/studio-v26.0.6.0) · [source](https://github.com/nunreasonable/ginrose)</sub>
 
 <br/>
 
@@ -145,7 +145,7 @@ Open-world Roblox game in Luau, set in the sertão of northeastern Brazil in 189
 
 #### [ccore](https://github.com/nunreasonable/cornwall-discord-application)
 
-The project Sollarety's infrastructure came from. Administration bot in Rust (rewritten from C# / .NET in November 2026) for the 12° Regimento de Infantaria "Chaves" in CONSTANTES: enlistment with automatic Roblox verification, deployments, a battle audit kept in sync with the regiment's spreadsheet, and promotions by rank. Its staff dashboard signs in with Discord and gives each officer what their rank allows. Server-locked on purpose. ccore for the 12° won't get as many updates from now on (it isn't disabled): it was the kickstart that let Sollarety shine. In the near future it may be rebranded into an "engine", my own Discord bot / app template for building any app.
+The project Sollarety's infrastructure came from. Administration bot in Rust (rewritten from C# / .NET in November 2026) for the 12° Regimento de Infantaria "Chaves" in CONSTANTES: enlistment with automatic Roblox verification, deployments, a battle audit kept in sync with the regiment's spreadsheet, and promotions by rank. Its staff dashboard signs in with Discord and gives each officer what their rank allows. Mass DMs end in a report of who got them and why the rest didn't, members can opt out of them, and a regimental blacklist keeps chosen Roblox accounts from enlisting. Server-locked on purpose. ccore for the 12° won't get as many updates from now on (it isn't disabled): it was the kickstart that let Sollarety shine. In the near future it may be rebranded into an "engine", my own Discord bot / app template for building any app.
 
 <sub>[site](https://ccore.daeese.me/) · [status](https://ccore.daeese.me/status/) · [terms](https://ccore.daeese.me/termsofservice/) · [privacy](https://ccore.daeese.me/privacypolicy/)</sub>
 
@@ -181,18 +181,16 @@ My personal Hyprland + Quickshell setup: pctrade's [end4-pC](https://github.com/
 
 <br/>
 
-<a href="https://discord.gg/3qdvhkNSS8">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/vltra-dark.svg" />
-    <img src="assets/vltra-light.svg" alt="VLTRA Entertainment: a Roblox game studio" width="860" />
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gdsm-dark.svg" />
+  <img src="assets/gdsm-light.svg" alt="GDSM: All Men. All Time." width="860" />
+</picture>
 
-#### [VLTRA Entertainment](https://discord.gg/3qdvhkNSS8)
+#### GDSM
 
-Where I work as a fullstack developer — systems, gameplay and tooling in Luau. The studio's community lives on Discord.
+All Men. All Time.
 
-<sub>[discord](https://discord.gg/3qdvhkNSS8)</sub>
+<br/>
 
 > More at **[daeese.me](https://daeese.me)** and **[apps.daeese.me](https://apps.daeese.me)**
 
