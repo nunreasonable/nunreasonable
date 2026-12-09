@@ -83,7 +83,7 @@ Discord bot for community servers: moderation with a warning history, Roblox ver
 
 Open-source community launcher that runs the official macOS Roblox client on Linux through [Rosemary](https://github.com/microlift/rosemary), a macOS compatibility layer. It downloads the client straight from Roblox and keeps it up to date, lifts the frame-rate cap, offers FastFlags from Roblox's allowlist and per-game profiles, checks the machine for things that get in the way, shows what you're playing on Discord and, if you turn it on, where the server you joined is. The client itself is never modified. Rust with GTK 4 / libadwaita, GPL-3.0+; experimental and only tested on one setup.
 
-**26.0.5.1** is current. Ginrose now runs natively on FreeBSD and GhostBSD as well as Linux, versions are numbered by year (year, major, features, fixes), and Discord can show the system you play on. Each release has a Flatpak with a one-line installer, Debian, Arch and RPM packages (Fedora and openSUSE), FreeBSD builds, a Nix flake and a Gentoo ebuild; the site has a download for each system and a page of common problems with their fixes. The Flatpak ships Ginrose's build of Rosemary: upstream main plus Ginrose's open pull requests.
+**26.1.1.0** is current. The launcher has a new look and tabs by subject (Play, Graphics, Game, Integrations, System), picks the GPU that runs Roblox on machines with more than one, and adds switches to keep the game on the performance cores, for faster shader math and for symbol keys that follow the keyboard layout. It now ships [ginrose-rosemary](https://github.com/nunreasonable/ginrose-rosemary), its own Rosemary fork: upstream's newest work plus fixes for frame pacing, lost key presses and mouse input, with a dev build to try fixes before a release. Runs on Linux, FreeBSD and GhostBSD, as a Flatpak with a one-line installer, Debian, Arch and RPM packages (Fedora and openSUSE), FreeBSD builds, a Nix flake and a Gentoo ebuild, plus untested aarch64 builds.
 
 <sub>[site](https://apps.daeese.me/ginrose/) · [download](https://apps.daeese.me/ginrose/#download) · [common problems](https://apps.daeese.me/ginrose/troubleshooting/) · [releases](https://github.com/nunreasonable/ginrose/releases/latest) · [source](https://github.com/nunreasonable/ginrose)</sub>
 
@@ -100,9 +100,9 @@ Open-source community launcher that runs the official macOS Roblox client on Lin
 
 The same idea for Roblox Studio: runs the official macOS Roblox Studio on Linux through Rosemary, built from Ginrose's code as a second program with its own app ID, folders and prefix. It's a development tool, so it leaves you in charge: any FastFlag, any environment variable or Rosemary build, a Repair button that downloads Studio again, and "Edit in Studio" links and Studio's browser login come back to the running Studio. Logging in, opening places, Team Create and dragging models work; some tools may still misbehave.
 
-**26.0.6.0** is current, Linux only, as a Flatpak with a one-line installer, Debian, Arch and RPM packages, a Nix flake and a Gentoo ebuild. Scrolling the Properties panel no longer closes Studio, dialogs float on tiling compositors such as Hyprland, and Rosemary moves to newer upstream work with the main menu on KDE's global menu bar. Control acts as Command in every shortcut by default.
+**26.1.1.0** is current, Linux only, as a Flatpak with a one-line installer, Debian, Arch and RPM packages, a Nix flake and a Gentoo ebuild. Studio gets tabs and Ginrose's new look, a GPU choice, a launch wrapper (for `gamescope` or `prime-run`), Ginrose's new switches and the same ginrose-rosemary, with frames one refresh apart and no more lost keys between frames. Control acts as Command in every shortcut by default.
 
-<sub>[site](https://apps.daeese.me/ginrose-studio/) · [download](https://apps.daeese.me/ginrose-studio/#download) · [common problems](https://apps.daeese.me/ginrose-studio/troubleshooting/) · [releases](https://github.com/nunreasonable/ginrose/releases/tag/studio-v26.0.6.0) · [source](https://github.com/nunreasonable/ginrose)</sub>
+<sub>[site](https://apps.daeese.me/ginrose-studio/) · [download](https://apps.daeese.me/ginrose-studio/#download) · [common problems](https://apps.daeese.me/ginrose-studio/troubleshooting/) · [releases](https://github.com/nunreasonable/ginrose/releases/tag/studio-v26.1.1.0) · [source](https://github.com/nunreasonable/ginrose)</sub>
 
 <br/>
 
@@ -160,7 +160,7 @@ The project Sollarety's infrastructure came from. Administration bot in Rust (re
 
 #### [Gentoo overlays](https://github.com/nunreasonable/rosemary-gentoo-overlay)
 
-Two unofficial Portage overlays, so Gentoo users can `emerge` these. [rosemary-gentoo-overlay](https://github.com/nunreasonable/rosemary-gentoo-overlay) builds [Rosemary](https://github.com/microlift/rosemary), the macOS compatibility layer behind Ginrose, from source as `app-emulation/rosemary` (0.4.1, an offline Cargo build), and ships `games-util/ginrose` for Ginrose and Ginrose Studio. [mocktail-gentoo-overlay](https://github.com/nunreasonable/mocktail-gentoo-overlay/tree/gentoo-overlay) has ebuilds for [Mocktail](https://github.com/komaruworld/mocktail), the compatibility runtime that runs the Android x86-64 Roblox client on Linux: `app-emulation/mocktail` (source build plus a live `-9999`) and `app-emulation/mocktail-bin` as a prebuilt fallback.
+Two unofficial Portage overlays, so Gentoo users can `emerge` these. [rosemary-gentoo-overlay](https://github.com/nunreasonable/rosemary-gentoo-overlay) builds [Rosemary](https://github.com/microlift/rosemary), the macOS compatibility layer behind Ginrose, from source as `app-emulation/rosemary` (0.4.1, an offline Cargo build), Ginrose's fork as `app-emulation/ginrose-rosemary`, and `games-util/ginrose` for Ginrose and Ginrose Studio (26.1.1.0). [mocktail-gentoo-overlay](https://github.com/nunreasonable/mocktail-gentoo-overlay/tree/gentoo-overlay) has ebuilds for [Mocktail](https://github.com/komaruworld/mocktail), the compatibility runtime that runs the Android x86-64 Roblox client on Linux: `app-emulation/mocktail` (source build plus a live `-9999`) and `app-emulation/mocktail-bin` as a prebuilt fallback.
 
 <sub>[rosemary overlay](https://github.com/nunreasonable/rosemary-gentoo-overlay) · [mocktail overlay](https://github.com/nunreasonable/mocktail-gentoo-overlay/tree/gentoo-overlay) · Rosemary and Mocktail are packaged, not mine; Ginrose is</sub>
 
@@ -208,7 +208,7 @@ All Men. All Time.
 
 <p>
   <a href="https://discord.com/users/1402344358199689348">
-    <img src="https://lanyard-profile-readme.cnrad.workers.dev/api/1402344358199689348?theme=dark&bg=00000000&hideDiscrim=true&borderRadius=14px&idleMessage=not%20listening%20to%20anything%20right%20now" alt="discord presence via lanyard" />
+    <img src="https://lanyard.kyrie25.dev/api/1402344358199689348?showBanner=animated&waveColor=transparent&waveSpotifyColor=transparent&bannerFilter=brightness(0.6)&hideDiscrim=true&idleMessage=nothing%20running%20right%20now" alt="discord presence via lanyard" />
   </a>
   <br/>
   <sub>live version on <a href="https://daeese.me">daeese.me</a></sub>
