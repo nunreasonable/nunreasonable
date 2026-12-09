@@ -207,8 +207,8 @@ All Men. All Time.
 ### Now playing
 
 <p>
-  <a href="https://discord.com/users/1402344358199689348">
-    <img src="https://lanyard.kyrie25.dev/api/1402344358199689348?showBanner=animated&waveColor=transparent&waveSpotifyColor=transparent&bannerFilter=brightness(0.6)&hideDiscrim=true&idleMessage=nothing%20running%20right%20now" alt="discord presence via lanyard" />
+  <a href="https://discord.com/users/1402027244645519371">
+    <img src="https://lanyard.kyrie25.dev/api/1402027244645519371?showBanner=animated&waveColor=transparent&waveSpotifyColor=transparent&bannerFilter=brightness(0.6)&hideDiscrim=true&idleMessage=nothing%20running%20right%20now" alt="discord presence via lanyard" />
   </a>
   <br/>
   <sub>live version on <a href="https://daeese.me">daeese.me</a></sub>
