@@ -1,9 +1,10 @@
 {
-  "total": 5802,
+  "total": 7811,
   "repositories": {
-    "ginrose-flatpak": 869,
-    "ginrose-studio": 194,
-    "ii-windows": 4667,
-    "quickshell-windows": 72
+    "ginrose": 629,
+    "ginrose-installer": 986,
+    "ginrose-studio": 232,
+    "ii-windows": 5771,
+    "quickshell-windows": 193
   }
 }
