@@ -1,6 +1,7 @@
 import json
 import os
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 OWNER = 'nunreasonable'
@@ -62,10 +63,18 @@ def main():
     for repo in pages(f'users/{OWNER}/repos'):
         if repo['owner']['login'].lower() != OWNER:
             continue
-        count = sum(asset['download_count']
-                    for release in pages(f'repos/{repo["full_name"]}/releases')
-                    if not release['draft']
-                    for asset in release['assets'])
+        try:
+            count = sum(asset['download_count']
+                        for release in pages(f'repos/{repo["full_name"]}/releases')
+                        if not release['draft']
+                        for asset in release['assets'])
+        except HTTPError as error:
+            # A repo GitHub blocks (451) or hides (403/404) can't take the
+            # whole counter down with it; skip it and count the rest.
+            if error.code not in (403, 404, 451):
+                raise
+            print(f'skipping {repo["full_name"]}: HTTP {error.code}')
+            continue
         if count:
             counts[repo['name']] = count
     total = sum(counts.values())
