@@ -1,11 +1,11 @@
 {
-  "total": 11357,
+  "total": 11602,
   "repositories": {
-    "ginrose": 2316,
-    "ginrose-installer": 996,
-    "ginrose-rosemary": 537,
+    "ginrose": 2459,
+    "ginrose-installer": 1000,
+    "ginrose-rosemary": 553,
     "ginrose-studio": 232,
-    "ii-windows": 6969,
-    "quickshell-windows": 307
+    "ii-windows": 7016,
+    "quickshell-windows": 342
   }
 }
